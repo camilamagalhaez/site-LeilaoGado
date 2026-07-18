@@ -1,0 +1,29 @@
+.App {
+  min-height: 100vh;
+  background-color: #324f1c;
+}
+
+.titulo-secao {
+  background-color: #d8992b;
+  padding: 15px 320px;
+  text-align: center;
+  margin: 30px auto;
+  width: fit-content;
+}
+
+.titulo-secao h2 {
+  margin: 0;
+  color: #000;
+  font-size: 24px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  max-width: 750px;
+  margin: 0 auto;
+}

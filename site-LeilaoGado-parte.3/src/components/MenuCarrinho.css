@@ -1,0 +1,96 @@
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-carrinho {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 1.25rem;
+  width: 90%;
+  max-width: 480px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.modal-carrinho h3 {
+  margin: 0 0 1rem 0;
+  color: #2d5016;
+  font-size: 1.2rem;
+}
+
+.itens {
+  max-height: 50vh;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #eee;
+  gap: 0.75rem;
+}
+
+.item-info {
+  flex: 1;
+  min-width: 0;
+}
+.item-info p {
+  margin: 0.15rem 0;
+  font-size: 0.95rem;
+}
+.preco { color: #d8992b; font-weight: 600; }
+
+.controles {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.controles button {
+  background: #f8f8f8;
+  border: 1px solid #ddd;
+  padding: 0.35rem 0.55rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.controles button:hover { background: #efefef; }
+.controles button.remover { color: #c0392b; }
+.controles span { min-width: 28px; text-align: center; }
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: #f7f7f7;
+  border: 1px solid #eee;
+  border-radius: 4px;
+}
+
+.limpar {
+  background: #e8e8e8;
+  border: 1px solid #d5d5d5;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.limpar:hover { background: #dcdcdc; }
+
+.vazio {
+  text-align: center;
+  color: #888;
+  padding: 1.5rem 0;
+  font-size: 0.95rem;
+}

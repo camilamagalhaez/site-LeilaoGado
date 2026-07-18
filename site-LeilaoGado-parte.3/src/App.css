@@ -1,0 +1,76 @@
+.App {
+  min-height: 100vh;
+  background-color: #e8e8e8;
+}
+
+.titulo-secao {
+  padding: 20px;
+  text-align: center;
+  margin: 10px auto;
+  width: fit-content;
+}
+
+.titulo-secao h2 {
+  margin: 0;
+  color: #2d5016;
+  font-size: 36px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.controles {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 15px;
+  margin: -5px auto;
+  max-width: 700px;
+}
+
+.controles p {
+  margin: 0;
+  font-weight: bold;
+  color: #333;
+  font-size: 18px;
+}
+
+.controles button {
+  background-color: #2d5016;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.controles button:hover {
+  background-color: #407021;
+}
+
+.btn-carrinho-controle {
+  background-color: transparent;
+  color: #333;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.btn-carrinho-controle:hover {
+  color: #ffffff;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 17px;
+  justify-content: center;
+  overflow-x: auto;
+  padding: 20px;
+  margin: 0 auto;
+}

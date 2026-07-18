@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "nome": "Coguvaca",
+    "raca": "Cogumelo",
+    "peso": "450kg",
+    "idade": 2,
+    "preco": 13500,
+    "imagem": "/assets/vaca-coguvaca.png"
+  },
+  {
+    "id": 2,
+    "nome": "Otis",
+    "raca": "Pintada",
+    "peso": "480kg",
+    "idade": 3,
+    "preco": 15500,
+    "imagem": "/assets/vaca-Otis.png"
+  },
+  {
+    "id": 3,
+    "nome": "Ana Castela",
+    "raca": "Gadonesa Afinada",
+    "peso": "490kg",
+    "idade": 5,
+    "preco": 11000,
+    "imagem": "/assets/vaca-Ana.png"
+  },
+  {
+    "id": 4,
+    "nome": "Demiurgo",
+    "raca": "Necros",
+    "peso": "600kg",
+    "idade": 4,
+    "preco": 17200,
+    "imagem": "/assets/vaca-Demiurgo.png"
+  },
+  {
+    "id": 5,
+    "nome": "Mula Manca",
+    "raca": "Defeituosa",
+    "peso": "500kg",
+    "idade": 6,
+    "preco": 7000,
+    "imagem": "/assets/vaca-Mulamanca.png"
+  }
+]
